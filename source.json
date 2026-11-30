@@ -4,8 +4,13 @@
   "version": "v4.0.2",
   "commit_sha": "e2730babbc89f02ef1559b042d33cbe24f5c3547",
   "url": "https://github.com/giantswarm/install-binary-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/giantswarm/install-binary-action/v4.0.2/sha256-a290dff03b325e0d62dab8158602d7ee482073161e3fffd230c4a8ca5b55598c.tar.gz",
+    "sha256": "a290dff03b325e0d62dab8158602d7ee482073161e3fffd230c4a8ca5b55598c",
+    "size_bytes": 285036
+  }
 }
